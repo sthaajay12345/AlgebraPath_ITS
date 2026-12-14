@@ -1,0 +1,19 @@
+AlgebraPath deployment preparation — verification
+================================================
+Completed checks:
+  - Python compilation: all Python source files compiled successfully.
+  - Offline tutoring and RDF/XML ontology smoke checks: 9 passed, 0 failed.
+  - Supplied ontology: 29 classes, 12 object properties, 11 data properties,
+    142 individuals, 5 topics, 30 questions, 7 misconceptions, 6 skills.
+  - Original simulated-learner evaluation rerun: all five policy metrics
+    for all three policies match the original supplied JSON.
+      Adaptive 67.0%; Fixed 44.4%; Random 27.0% learning all topics.
+  - All historical simulation results and both original OWL files preserved.
+
+Limitations:
+  The offline checks used the RDF/XML asserted-fact fallback because
+  Owlready2 was unavailable in this environment. They did not run HermiT
+  or test SPARQL, Flask, or Streamlit in a live environment; the required
+  packages are in requirements.txt. Use README.md for deployment and for
+  the original test suite. The Streamlit app has not yet been deployed.
+  Simulation times vary by environment; the rerun is not human-user evidence.
